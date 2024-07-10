@@ -16,6 +16,8 @@ Dans ce mode, il n'y a aucune limite de temps pour répondre. Par contre, les mu
 
 Un mix des modes *contre la montre* et *aléatoire* : les musiques commencent **aléatoirement** et vous avez **8 secondes** pour répondre !
 
+![Choix des différents modes de jeux sur le site](https://drive.google.com/file/d/1yxoB07OP2oP7_HfHxpD9n1uvZRe6EyMW/view?usp=sharing)
+
 
 > [!WARNING]
 > Si vous jouez sur une version *hebergée*, le chargement des musiques peut-être long si votre connexion est mauvaise. Dans les modes *contre la montre* et *extreme*, le chronomètre se lance **même si la musique n'est pas lancée**. Les modes *Normal* et *Aléatoire* sont donc conseillés.
