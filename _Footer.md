@@ -1,3 +1,5 @@
-[Les différents modes de jeux](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Les-diff%C3%A9rents-modes-de-jeux)  
+[Accueil](https://github.com/CharlesMassuard/FindCastillonSong/wiki)  
 [Fonctionnement du jeu](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Fonctionnement-du-jeu)  
-[Problèmes connus](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Probl%C3%A8mes-connus)
+[Les différents modes de jeux](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Les-diff%C3%A9rents-modes-de-jeux)  
+[Problèmes connus](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Probl%C3%A8mes-connus)  
+[Utiliser le site](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Utiliser-le-site)  
