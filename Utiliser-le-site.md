@@ -17,7 +17,7 @@ Le moyen le plus simple est de télécharger la dernière *release* disponible s
 
 4. Une fois l'archive téléchargée, extrayez là.<br>
 
-5. Lancer le fichier **index.html**
+5. Lancez le fichier **index.html**
 
 **Vous pouvez jouer !**
 <br>
