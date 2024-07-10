@@ -7,7 +7,5 @@
 Dû à des raisons de droits d'auteurs, le site ne peut malheureusement pas être hébergé.  
 Afin de l'utiliser, veuillez suivre une des étapes décrites ici : [Utiliser le site](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Utiliser-le-site)
 ***
-
-[Les différents modes de jeux](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Les-diff%C3%A9rents-modes-de-jeux)  
-[Fonctionnement du jeu](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Fonctionnement-du-jeu)  
-[Problèmes connus](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Probl%C3%A8mes-connus)
+![Page d'accueil du site](https://drive.google.com/uc?export=view&id=1pv2Zz6cGY6aqvR-mod33pPu58_ArF_pY)
+*Page d'accueil du site*
