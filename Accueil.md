@@ -1,1 +1,0 @@
-# Bienvenue sur le Wiki de **Find Castillon's Song** !
