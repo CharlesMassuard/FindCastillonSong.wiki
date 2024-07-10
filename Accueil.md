@@ -1,3 +1,8 @@
 # Bienvenue sur le wiki de **Find Castillon's Song** !
 
-Ici, vous pourrez apprendre à jouer !
+### Découvrez ici tout ce qu'il y a à savoir sur le site !
+
+
+***
+
+[Les différents modes de jeux](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Les-diff%C3%A9rents-modes-de-jeux)
