@@ -16,4 +16,4 @@ Vous pouvez également mettre *Pause*, ce qui met en pause la *musique* _**et**_
 Une fois les 27 sons passés, un *pop-up* vous indique votre score final.
 
 > [!WARNING]
-> Certaines fonctionnalités peuvent ne pas fonctionner correctement si votre connexion est faible ou si vous êtes sur un appareil **IOS**.
+> Certaines fonctionnalités peuvent ne pas fonctionner correctement si votre connexion est faible ou si vous êtes sur un appareil **IOS** *(voir [les problèmes connus](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Probl%C3%A8mes-connus))*.
