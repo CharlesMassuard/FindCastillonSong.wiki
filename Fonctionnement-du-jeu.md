@@ -13,7 +13,7 @@ Si la réponse est bonne, l'arrière plan s'affiche en vert, sinon en rouge.
 Tout au long de la partie, vous pouvez voir votre score s'actualiser.
 Vous pouvez également mettre *Pause*, ce qui met en pause la *musique* _**et**_ le *chronomètre*.
 
-Une fois les 27 sons passés, un *pop-up* vous indique votre score final.
+Une fois les 20 sons passés, un *pop-up* vous indique votre score final.
 
 > [!WARNING]
 > Certaines fonctionnalités peuvent ne pas fonctionner correctement si votre connexion est faible ou si vous êtes sur un appareil **IOS** *(voir [les problèmes connus](https://github.com/CharlesMassuard/FindCastillonSong/wiki/Probl%C3%A8mes-connus))*.
