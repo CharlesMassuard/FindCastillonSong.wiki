@@ -1,4 +1,4 @@
-### **Find Castillon's Song** propose 4 modes de jeux différents. Pour chaque mode de jeu, vous devrez retrouver le nom de **27 musiques**.
+### **Find Castillon's Song** propose 4 modes de jeux différents. Pour chaque mode de jeu, vous devrez retrouver le nom de **20 musiques**.
 
 <u>**Mode Normal**</u>
 
