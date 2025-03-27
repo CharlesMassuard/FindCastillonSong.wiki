@@ -8,7 +8,7 @@ Une fois le nom choisi, vous pouvez cliquer sur **Valider** ou cliquer sur la to
 Si la réponse est bonne, l'arrière plan s'affiche en vert, sinon en rouge.
 
 > [!TIP]
-> Les accents et majuscules ne sont pas prit en compte. Vous pouvez ainsi écrire **"c'est drole"** *(pour "C'est drôle")*, et la réponse sera correcte. Attention, la ponctuation *(par exemple l'apostrophoe)* et les espaces sont pris en compte.
+> Les accents et majuscules ne sont pas prit en compte. Vous pouvez ainsi écrire **"c'est drole"** *(pour "C'est drôle")*, et la réponse sera correcte. Attention, la ponctuation *(par exemple l'apostrophe)* et les espaces sont pris en compte.
 
 Tout au long de la partie, vous pouvez voir votre score s'actualiser.
 Vous pouvez également mettre *Pause*, ce qui met en pause la *musique* _**et**_ le *chronomètre*.
